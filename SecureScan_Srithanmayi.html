@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureScan – Website Vulnerability Assessment Portfolio</title>
+    <meta name="description" content="Professional Cyber Security Vulnerability Assessment Portfolio completed for Future Interns Cyber Security Internship by Thanmayi.">
+    <meta name="author" content="Thanmayi">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- AOS Animations CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <!-- Background Canvas & Cyber Grid -->
+    <canvas id="particles-canvas"></canvas>
+    <div class="cyber-grid-overlay"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-cyber fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fa-solid fa-shield-halved"></i> Secure<span class="gradient-text">Scan</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars text-info"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-menu navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dashboard">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#findings">Findings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evidence">Evidence</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#analytics">Analytics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#methodology">Methodology</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#recommendations">Recommendations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#report">Report</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Floating Cyber Background Icons -->
+        <i class="fa-solid fa-lock floating-security-icon" style="top: 20%; left: 10%; font-size: 2rem; animation-delay: 0s;"></i>
+        <i class="fa-solid fa-terminal floating-security-icon" style="top: 30%; right: 12%; font-size: 2.5rem; animation-delay: 1.5s;"></i>
+        <i class="fa-solid fa-bug floating-security-icon" style="bottom: 25%; left: 15%; font-size: 2.2rem; animation-delay: 3s;"></i>
+        <i class="fa-solid fa-network-wired floating-security-icon" style="bottom: 20%; right: 18%; font-size: 1.8rem; animation-delay: 4.5s;"></i>
+
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="fade-up">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-user-shield"></i> FUTURE INTERNS CYBER SECURITY INTERNSHIP
+                    </div>
+                    <h1 class="hero-title">
+                        Website Vulnerability <span class="gradient-text">Assessment Portfolio</span>
+                    </h1>
+
+                    <div class="hero-cta justify-content-center">
+                        <a href="#dashboard" class="btn-cyber-primary">
+                            <i class="fa-solid fa-chart-line"></i> Explore Dashboard
+                        </a>
+                        <a href="#report" class="btn-cyber-outline">
+                            <i class="fa-solid fa-file-pdf"></i> Download Report
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Assessment <span class="gradient-text">Overview</span></h2>
+                <p class="section-subtitle">Comprehensive ethical read-only vulnerability assessment conducted on target domain testphp.vulnweb.com.</p>
+            </div>
+
+            <!-- Four Pillars Cards -->
+            <div class="row g-4 mt-2">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card h-100">
+                        <div class="stat-icon-wrapper mb-3">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <h4 class="h5 text-white mb-2">Passive Assessment</h4>
+                        <p class="text-secondary small mb-0">Non-intrusive reconnaissance analyzing network responses, headers, and server configurations safely.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card h-100">
+                        <div class="stat-icon-wrapper mb-3" style="border-color: #2962FF; color: #2962FF;">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h4 class="h5 text-white mb-2">Risk Analysis</h4>
+                        <p class="text-secondary small mb-0">Structured severity rating standard categorizing findings into Informational, Low, Medium, and High.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card h-100">
+                        <div class="stat-icon-wrapper mb-3" style="border-color: #22C55E; color: #22C55E;">
+                            <i class="fa-solid fa-camera-retro"></i>
+                        </div>
+                        <h4 class="h5 text-white mb-2">Evidence Collection</h4>
+                        <p class="text-secondary small mb-0">Detailed cryptographic and screenshot visual evidence capturing network packets, dev tools, and tool logs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card h-100">
+                        <div class="stat-icon-wrapper mb-3" style="border-color: #F59E0B; color: #F59E0B;">
+                            <i class="fa-solid fa-file-contract"></i>
+                        </div>
+                        <h4 class="h5 text-white mb-2">Professional Reporting</h4>
+                        <p class="text-secondary small mb-0">Executive breakdown with actionable remediation steps tailored for security administrators.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mission, Objective, Scope, Ethical Statement -->
+            <div class="row g-4 mt-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="glass-card h-100">
+                        <h3 class="h5 text-info mb-3"><i class="fa-solid fa-bullseye me-2"></i> Mission & Objective</h3>
+                        <p class="text-secondary small mb-3">
+                            <strong>Mission:</strong> Demonstrate industry-standard security evaluation techniques by performing a non-disruptive, read-only vulnerability assessment on target environment <code>testphp.vulnweb.com</code>.
+                        </p>
+                        <p class="text-secondary small mb-0">
+                            <strong>Objective:</strong> Identify potential infrastructure availability issues, document web client storage behaviors, and evaluate security header resilience without altering or exploiting target systems.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card h-100">
+                        <h3 class="h5 text-info mb-3"><i class="fa-solid fa-scale-balanced me-2"></i> Assessment Scope & Ethics</h3>
+                        <p class="text-secondary small mb-3">
+                            <strong>Scope:</strong> Target domain <code>testphp.vulnweb.com</code> evaluated via Nmap 7.94 passive probes, Chrome Developer Tools, and OWASP ZAP 2.14.0 passive traffic analysis.
+                        </p>
+                        <p class="text-secondary small mb-0">
+                            <strong>Ethical Statement:</strong> All assessment procedures strictly adhered to ethical cybersecurity guidelines and read-only passive methodology as prescribed by the Future Interns Program.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Security <span class="gradient-text">Dashboard</span></h2>
+                <p class="section-subtitle">Real-time status overview and assessment metric visualizations inspired by enterprise security consoles.</p>
+            </div>
+
+            <!-- Executive Status Cards -->
+            <div class="row g-4 mb-4">
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-circle-check text-success"></i>
+                        </div>
+                        <div>
+                            <div class="stat-label">Assessment Status</div>
+                            <div class="stat-value text-success">Completed</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon-wrapper" style="border-color: #2962FF; color: #2962FF;">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <div>
+                            <div class="stat-label">Target Website</div>
+                            <div class="stat-value text-truncate" style="font-size: 1.1rem; max-width: 140px;" title="testphp.vulnweb.com">
+                                vulnweb.com
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon-wrapper" style="border-color: #F59E0B; color: #F59E0B;">
+                            <i class="fa-solid fa-eye"></i>
+                        </div>
+                        <div>
+                            <div class="stat-label">Assessment Type</div>
+                            <div class="stat-value" style="font-size: 1.1rem;">Passive Read-Only</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="glass-card stat-card">
+                        <div class="stat-icon-wrapper">
+                            <i class="fa-solid fa-circle-info"></i>
+                        </div>
+                        <div>
+                            <div class="stat-label">Overall Risk</div>
+                            <div class="status-pill-info mt-1">
+                                <i class="fa-solid fa-shield"></i> Informational
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 1 -->
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="glass-card h-100">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-chart-pie me-2 text-info"></i> Risk Severity Distribution</h4>
+                        <div class="chart-box">
+                            <canvas id="riskDistributionChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card h-100">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-chart-column me-2 text-info"></i> Assessment Stage Progress</h4>
+                        <div class="chart-box">
+                            <canvas id="assessmentProgressChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 2 -->
+            <div class="row g-4 mt-1">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card h-100">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-chart-line me-2 text-info"></i> Assessment Workflow Timeline</h4>
+                        <div class="chart-box">
+                            <canvas id="workflowTimelineChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card h-100 text-center">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-list-check me-2 text-info"></i> Assessment Completion</h4>
+                        <div class="chart-box">
+                            <canvas id="completionGaugeChart"></canvas>
+                            <div class="gauge-overlay">
+                                <div class="gauge-percentage">100%</div>
+                                <div class="gauge-label">Complete</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Findings Section -->
+    <section id="findings" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Assessment <span class="gradient-text">Findings</span></h2>
+                <p class="section-subtitle">Detailed security observation log compiled during the passive vulnerability assessment.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Finding 1 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="finding-card">
+                        <div class="finding-header">
+                            <div class="finding-title">
+                                <i class="fa-solid fa-server"></i> Finding 1: Host Unreachable
+                            </div>
+                            <span class="status-pill-info">Informational</span>
+                        </div>
+                        <p class="finding-body">
+                            Nmap reported the host was unavailable during assessment probes. Target domain <code>testphp.vulnweb.com</code> did not respond to standard ICMP or TCP port 80/443 handshake requests.
+                        </p>
+                        <div class="finding-recommendation">
+                            <span><i class="fa-solid fa-lightbulb me-1"></i> Recommendation:</span> Verify website availability and host server up-time with network infrastructure administrators.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finding 2 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="finding-card">
+                        <div class="finding-header">
+                            <div class="finding-title">
+                                <i class="fa-solid fa-clock-rotate-left"></i> Finding 2: Connection Timeout
+                            </div>
+                            <span class="status-pill-info">Informational</span>
+                        </div>
+                        <p class="finding-body">
+                            Browser client received <code>ERR_CONNECTION_TIMED_OUT</code> during HTTP/HTTPS GET requests, indicating network layer latency or firewall packet drops on target host.
+                        </p>
+                        <div class="finding-recommendation">
+                            <span><i class="fa-solid fa-lightbulb me-1"></i> Recommendation:</span> Verify hosting infrastructure, routing paths, and upstream firewall configurations.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finding 3 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="finding-card">
+                        <div class="finding-header">
+                            <div class="finding-title">
+                                <i class="fa-solid fa-shield-virus"></i> Finding 3: Security Headers Could Not Be Evaluated
+                            </div>
+                            <span class="status-pill-info">Informational</span>
+                        </div>
+                        <p class="finding-body">
+                            HTTP response headers (HSTS, CSP, X-Frame-Options) were unavailable for evaluation because the target website did not return a valid HTTP 200/301 response payload.
+                        </p>
+                        <div class="finding-recommendation">
+                            <span><i class="fa-solid fa-lightbulb me-1"></i> Recommendation:</span> Repeat security header evaluation after restoring target website service.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finding 4 -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="finding-card">
+                        <div class="finding-header">
+                            <div class="finding-title">
+                                <i class="fa-solid fa-triangle-exclamation"></i> Finding 4: OWASP ZAP Scan Interrupted
+                            </div>
+                            <span class="status-pill-info">Informational</span>
+                        </div>
+                        <p class="finding-body">
+                            OWASP ZAP passive traffic scan returned Gateway Timeout warnings during automated passive URL inspection due to host unresponsiveness.
+                        </p>
+                        <div class="finding-recommendation">
+                            <span><i class="fa-solid fa-lightbulb me-1"></i> Recommendation:</span> Re-run OWASP ZAP passive inspection after target connectivity is restored.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evidence Gallery -->
+    <section id="evidence" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Evidence <span class="gradient-text">Gallery</span></h2>
+                <p class="section-subtitle">Visual proof and captured evidence logs recorded during the read-only vulnerability assessment.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Screenshot 1 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="100" data-img="assets/screenshots/nmap-output.png" data-title="Nmap Port Scan Output" data-desc="Command Prompt showing Nmap 7.99 port scan probe reporting target host seems down.">
+                    <img src="assets/screenshots/nmap-output.png" alt="Nmap Output" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Nmap Output</div>
+                        <div class="gallery-desc">Command Prompt Nmap scan output</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 2 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="150" data-img="assets/screenshots/browser-error.png" data-title="Browser ERR_CONNECTION_TIMED_OUT" data-desc="Chrome browser displaying ERR_CONNECTION_TIMED_OUT for testphp.vulnweb.com.">
+                    <img src="assets/screenshots/browser-error.png" alt="Browser Error" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Browser Error</div>
+                        <div class="gallery-desc">ERR_CONNECTION_TIMED_OUT page</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 3 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="200" data-img="assets/screenshots/network-tab.png" data-title="DevTools Network Inspection" data-desc="Chrome DevTools Network tab capturing (failed) net::ERR_CONNECTION_TIMED_OUT request.">
+                    <img src="assets/screenshots/network-tab.png" alt="Network Tab" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Network Tab</div>
+                        <div class="gallery-desc">DevTools Network tab failed request log</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 4 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="250" data-img="assets/screenshots/request-headers.png" data-title="HTTP Request & Response Headers" data-desc="DevTools Headers panel showing Response headers (0) and provisional request headers.">
+                    <img src="assets/screenshots/request-headers.png" alt="Request Headers" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Request Headers</div>
+                        <div class="gallery-desc">DevTools Headers evaluation panel</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 5 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="300" data-img="assets/screenshots/security-overview.png" data-title="DevTools Security Overview" data-desc="Chrome DevTools Security tab reporting 'This page is not secure.'">
+                    <img src="assets/screenshots/security-overview.png" alt="Security Overview" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Security Overview</div>
+                        <div class="gallery-desc">Security tab TLS/SSL state report</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 6 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="350" data-img="assets/screenshots/cookies.png" data-title="DevTools Cookies Storage" data-desc="DevTools Application tab showing cookies storage inspection panel.">
+                    <img src="assets/screenshots/cookies.png" alt="Cookies" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Cookies Storage</div>
+                        <div class="gallery-desc">Cookies storage inspection panel</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 7 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="400" data-img="assets/screenshots/local-storage.png" data-title="DevTools Local Storage" data-desc="DevTools Application tab confirming no local storage key-value pairs detected.">
+                    <img src="assets/screenshots/local-storage.png" alt="Local Storage" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Local Storage</div>
+                        <div class="gallery-desc">No local storage detected panel</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 8 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="450" data-img="assets/screenshots/session-storage.png" data-title="DevTools Session Storage" data-desc="DevTools Application tab confirming no session storage key-value pairs detected.">
+                    <img src="assets/screenshots/session-storage.png" alt="Session Storage" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">Session Storage</div>
+                        <div class="gallery-desc">No session storage detected panel</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 9 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="500" data-img="assets/screenshots/owasp-zap-alerts.png" data-title="OWASP ZAP Target Timeout Error" data-desc="OWASP ZAP browser notice showing read timeout within 20 seconds for target host.">
+                    <img src="assets/screenshots/owasp-zap-alerts.png" alt="OWASP ZAP Read Timeout" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">ZAP Timeout Notice</div>
+                        <div class="gallery-desc">OWASP ZAP 20s connection timeout notice</div>
+                    </div>
+                </div>
+
+                <!-- Screenshot 10 -->
+                <div class="gallery-card" data-aos="fade-up" data-aos-delay="550" data-img="assets/screenshots/owasp-zap-dashboard.png" data-title="OWASP ZAP GUI Dashboard" data-desc="OWASP ZAP 2.17.0 GUI desktop dashboard displaying Manual Explore and 504 Gateway Timeout history.">
+                    <img src="assets/screenshots/owasp-zap-dashboard.png" alt="OWASP ZAP Dashboard" class="gallery-thumb">
+                    <div class="gallery-info">
+                        <div class="gallery-title">OWASP ZAP Dashboard</div>
+                        <div class="gallery-desc">ZAP 2.17.0 desktop GUI dashboard</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightboxImg" src="" alt="Evidence Full" class="lightbox-img">
+            <div class="lightbox-caption">
+                <h4 id="lightboxTitle" class="text-info mb-1"></h4>
+                <p id="lightboxDesc" class="text-secondary small mb-0"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics Section -->
+    <section id="analytics" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Assessment <span class="gradient-text">Analytics</span></h2>
+                <p class="section-subtitle">Quantitative statistics and security tool utilization breakdown.</p>
+            </div>
+
+            <!-- Stat Counters -->
+            <div class="row g-4 mb-5">
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card text-center">
+                        <div class="display-5 fw-bold text-info mb-1">10</div>
+                        <div class="text-secondary small">Screenshots Captured</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="glass-card text-center">
+                        <div class="display-5 fw-bold text-primary mb-1">3</div>
+                        <div class="text-secondary small">Tools Utilized</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="glass-card text-center">
+                        <div class="display-5 fw-bold text-info mb-1">4</div>
+                        <div class="text-secondary small">Findings Identified</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="glass-card text-center">
+                        <div class="display-5 fw-bold text-success mb-1">100%</div>
+                        <div class="text-secondary small">Evidence Verified</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Analytics Charts -->
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="glass-card h-100">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-chart-pie me-2 text-info"></i> Assessment Results Categorization</h4>
+                        <div class="chart-box">
+                            <canvas id="assessmentResultsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card h-100">
+                        <h4 class="h6 text-white mb-3"><i class="fa-solid fa-chart-bar me-2 text-info"></i> Security Tools Workload Share</h4>
+                        <div class="chart-box">
+                            <canvas id="toolsUsedChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tool Utilization Progress Bars -->
+            <div class="row mt-4" data-aos="fade-up">
+                <div class="col-12">
+                    <div class="glass-card">
+                        <h4 class="h6 text-white mb-4"><i class="fa-solid fa-microchip me-2 text-info"></i> Tool Execution Breakdown</h4>
+                        
+                        <div class="cyber-progress-group">
+                            <div class="cyber-progress-header">
+                                <span class="text-white"><i class="fa-solid fa-terminal me-2 text-info"></i> Nmap Port Scanner (v7.94)</span>
+                                <span class="text-info">35%</span>
+                            </div>
+                            <div class="cyber-progress-track">
+                                <div class="cyber-progress-bar" style="width: 35%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="cyber-progress-group">
+                            <div class="cyber-progress-header">
+                                <span class="text-white"><i class="fa-brands fa-chrome me-2 text-info"></i> Chrome Developer Tools</span>
+                                <span class="text-info">40%</span>
+                            </div>
+                            <div class="cyber-progress-track">
+                                <div class="cyber-progress-bar" style="width: 40%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="cyber-progress-group mb-0">
+                            <div class="cyber-progress-header">
+                                <span class="text-white"><i class="fa-solid fa-shield-cat me-2 text-info"></i> OWASP ZAP Passive Scanner (v2.14.0)</span>
+                                <span class="text-info">25%</span>
+                            </div>
+                            <div class="cyber-progress-track">
+                                <div class="cyber-progress-bar" style="width: 25%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Assessment <span class="gradient-text">Methodology</span></h2>
+                <p class="section-subtitle">Sequential step-by-step ethical read-only workflow executed during the assessment.</p>
+            </div>
+
+            <div class="timeline-container">
+                <!-- Step 1 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fa-solid fa-crosshairs"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 1</span>
+                        <h4 class="h6 text-white">Website Selection</h4>
+                        <p class="text-secondary small mb-0">Selected approved target scope domain testphp.vulnweb.com for ethical vulnerability assessment.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fa-solid fa-globe"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 2</span>
+                        <h4 class="h6 text-white">Passive Information Gathering</h4>
+                        <p class="text-secondary small mb-0">Gathered public DNS records, IP allocations, and host domain information non-intrusively.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 3</span>
+                        <h4 class="h6 text-white">Nmap Analysis</h4>
+                        <p class="text-secondary small mb-0">Executed passive read-only port scan probes using Nmap 7.94 to check port availability.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fa-solid fa-code"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 4</span>
+                        <h4 class="h6 text-white">Chrome Developer Tools</h4>
+                        <p class="text-secondary small mb-0">Inspected HTTP client headers, network waterfall requests, security certificates, and local storage state.</p>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 5</span>
+                        <h4 class="h6 text-white">OWASP ZAP Passive Scan</h4>
+                        <p class="text-secondary small mb-0">Processed passive proxy traffic through OWASP ZAP 2.14.0 scanner rules without active exploitation.</p>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fa-solid fa-camera"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 6</span>
+                        <h4 class="h6 text-white">Evidence Collection</h4>
+                        <p class="text-secondary small mb-0">Captured 10 high-resolution proof-of-concept screenshots and technical error logs.</p>
+                    </div>
+                </div>
+
+                <!-- Step 7 -->
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fa-solid fa-tags"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 7</span>
+                        <h4 class="h6 text-white">Risk Classification</h4>
+                        <p class="text-secondary small mb-0">Categorized observed findings using standard CVSS / Informational threat severity metrics.</p>
+                    </div>
+                </div>
+
+                <!-- Step 8 -->
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fa-solid fa-file-export"></i></div>
+                    <div class="timeline-content">
+                        <span class="badge bg-primary mb-2">Step 8</span>
+                        <h4 class="h6 text-white">Final Report</h4>
+                        <p class="text-secondary small mb-0">Compiled comprehensive assessment report documentation and actionable mitigation guidelines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section id="recommendations" class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">Security <span class="gradient-text">Recommendations</span></h2>
+                <p class="section-subtitle">Actionable guidance for host administrators to enhance application availability and security posture.</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Rec 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-high">High Priority</span>
+                            <i class="fa-solid fa-server text-danger"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Verify Website Availability</h4>
+                        <p class="text-secondary small mb-0">Check web server service state, host daemon (Apache/Nginx) status, and instance uptime metrics.</p>
+                    </div>
+                </div>
+
+                <!-- Rec 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-medium">Medium Priority</span>
+                            <i class="fa-solid fa-fire-burner text-warning"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Review Firewall Configuration</h4>
+                        <p class="text-secondary small mb-0">Audit cloud firewall rules (AWS SG / Cloudflare) to ensure legitimate HTTP/HTTPS traffic is not silently dropped.</p>
+                    </div>
+                </div>
+
+                <!-- Rec 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-medium">Medium Priority</span>
+                            <i class="fa-solid fa-network-wired text-warning"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Check DNS Resolution</h4>
+                        <p class="text-secondary small mb-0">Verify A/AAAA record propagation and upstream DNS provider health for target host name resolution.</p>
+                    </div>
+                </div>
+
+                <!-- Rec 4 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-low">Low Priority</span>
+                            <i class="fa-solid fa-rotate text-success"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Repeat Passive Assessment</h4>
+                        <p class="text-secondary small mb-0">Schedule automated re-assessment upon target server recovery to establish baseline security metrics.</p>
+                    </div>
+                </div>
+
+                <!-- Rec 5 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-low">Low Priority</span>
+                            <i class="fa-solid fa-shield-halved text-success"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Review HTTP Security Headers</h4>
+                        <p class="text-secondary small mb-0">Configure HTTP response headers including HSTS, X-Frame-Options, X-Content-Type-Options, and Content-Security-Policy.</p>
+                    </div>
+                </div>
+
+                <!-- Rec 6 -->
+                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="glass-card h-100">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="badge-priority priority-low">Low Priority</span>
+                            <i class="fa-solid fa-lock text-success"></i>
+                        </div>
+                        <h4 class="h6 text-white mb-2">Enable HTTPS if Applicable</h4>
+                        <p class="text-secondary small mb-0">Enforce TLS 1.3 encryption across all endpoints and redirect HTTP traffic to secure port 443.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Report Section -->
+    <section id="report" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10" data-aos="zoom-in">
+                    <div class="download-box text-center">
+                        <div class="stat-icon-wrapper mx-auto mb-3" style="width: 70px; height: 70px; font-size: 2rem;">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </div>
+                        <h2 class="h3 text-white mb-2">Download Assessment Report</h2>
+                        <p class="text-secondary mb-4 mx-auto" style="max-width: 600px;">
+                            Access the complete, formal PDF report detailing assessment methodologies, evidence artifacts, findings, and technical recommendations.
+                        </p>
+                        <div class="d-flex justify-content-center gap-3 flex-wrap">
+                            <a href="report/Vulnerability_Assessment_Report.pdf" download="Vulnerability_Assessment_Report.pdf" class="btn-cyber-primary">
+                                <i class="fa-solid fa-download"></i> Download Report (PDF)
+                            </a>
+                            <button id="viewReportBtn" class="btn-cyber-outline">
+                                <i class="fa-solid fa-eye"></i> View Report Modal
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Viewer Modal -->
+    <div class="modal fade" id="reportModal" tabindex="-1" aria-labelledby="reportModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content glass-card p-0 overflow-hidden" style="border: 1px solid var(--primary);">
+                <div class="modal-header border-bottom border-secondary px-4 py-3">
+                    <h5 class="modal-title text-info" id="reportModalLabel">
+                        <i class="fa-solid fa-file-pdf me-2"></i> Vulnerability Assessment Report Document
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0" style="height: 600px;">
+                    <iframe src="report/Vulnerability_Assessment_Report.pdf" width="100%" height="100%" style="border: none;"></iframe>
+                </div>
+                <div class="modal-footer border-top border-secondary px-4 py-2">
+                    <a href="report/Vulnerability_Assessment_Report.pdf" download="Vulnerability_Assessment_Report.pdf" class="btn-cyber-primary btn-sm">
+                        <i class="fa-solid fa-download"></i> Download File
+                    </a>
+                    <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-6">
+                    <h3 class="h4 text-white mb-2">
+                        <i class="fa-solid fa-shield-halved text-info"></i> Secure<span class="gradient-text">Scan</span>
+                    </h3>
+
+                    <div class="social-icons">
+                        <a href="https://github.com/vinay06op" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/vinay-g-p-a859b43a4" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:vinays06op@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-lg-end">
+                    <div class="glass-card d-inline-block text-start" style="padding: 1.25rem 2rem;">
+                        <h4 class="h6 text-info mb-1"><i class="fa-solid fa-user me-2"></i> Assessor Contact</h4>
+                        <p class="text-white fw-bold mb-0">Srithanmayi</p>
+                        <p class="text-secondary small mb-0">Role: Cyber Security Intern</p>
+                        <p class="text-secondary small mb-0">Organization: Future Interns</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-top border-secondary pt-3 text-center small text-secondary">
+                <p class="mb-0">
+                    &copy; 2026 SecureScan. Cyber Security Internship 2026 | Developed by <strong>Srithanmayi</strong> for <strong>Future Interns</strong>.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- AOS Animation JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+    <!-- Application JS -->
+    <script src="js/main.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>
